@@ -3,6 +3,7 @@
 [中文（Chinese）](README.md) **English（英文）**
 
 Release source code of the C++ Expression Simplifier by Yuhei Studio.
+Linux and macOS users are not supported for the time being.😓
 
 - Version: 1.1.0
 - Release interface version: `Version 1.1.0` (without the Dev suffix)
