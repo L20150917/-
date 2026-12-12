@@ -3,6 +3,7 @@
 **中文（Chinese）** [English（英文）](README.en.md)
 
 宇黑工作室出品的 C++ 算式简化器正式版源码。
+Linux和macOS用户暂不适配😓
 
 - 版本：1.1.0
 - 正式版界面版本号：`Version 1.1.0`（不含 Dev 后缀）
