@@ -1,6 +1,6 @@
 # Expression Simplifier Release
 
-[中文](README.md) | **English**
+[中文（Chinese）](README.md) | **English（英文）**
 
 Release source code of the C++ Expression Simplifier by Yuhei Studio.
 
