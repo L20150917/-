@@ -1,0 +1,19 @@
+# Expression Simplifier Release
+
+[中文](README.md) | **English**
+
+Release source code of the C++ Expression Simplifier by Yuhei Studio.
+
+- Version: 1.1.0
+- Release interface version: `Version 1.1.0` (without the Dev suffix)
+- Language: C++98
+- Main source file: `expression_simplifier.cpp`
+- Test sources: `tests/`
+
+## Build
+
+```bash
+g++ -std=c++98 -Wall -o simplifier expression_simplifier.cpp
+```
+
+On Windows, use Dev-C++ or g++. On Android, import the source into CxxDroid and run it.
