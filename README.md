@@ -1,6 +1,6 @@
 # 算式简化器正式版
 
-**中文（Chinese）** | [English（英文）](README.en.md)
+**中文（Chinese）** [English（英文）](README.en.md)
 
 宇黑工作室出品的 C++ 算式简化器正式版源码。
 
